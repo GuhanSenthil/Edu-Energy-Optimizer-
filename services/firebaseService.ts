@@ -7,14 +7,14 @@ import type { FirebaseSensorData, DeviceStates } from '../types';
 // This configuration object is used to connect to your Firebase project.
 // Ensure these values are correct for your project.
 const firebaseConfig = {
-    apiKey: "AIzaSyAHpcNZNRbJeSSA1pD7_Y9z4lkBkwHjiAI",
-    authDomain: "edu-energy-a2b55.firebaseapp.com",
-    databaseURL: "https://edu-energy-a2b55-default-rtdb.asia-southeast1.firebasedatabase.app",
-    projectId: "edu-energy-a2b55",
-    storageBucket: "edu-energy-a2b55.appspot.com",
-    messagingSenderId: "875180739303",
-    appId: "1:875180739303:web:d0d08d181129c36d9df042",
-    measurementId: "G-24L6DG1SBJ"
+    apiKey: "",
+    authDomain: "",
+    databaseURL: "",
+    projectId: "",
+    storageBucket: "",
+    messagingSenderId: "",
+    appId: "",
+    measurementId: ""
 };
 
 let db: ReturnType<typeof getDatabase> | null = null;
