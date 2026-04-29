@@ -1,0 +1,6 @@
+{
+  "name": "Edu Energy Optimizer Dashboard",
+  "description": "An intelligent dashboard that uses AI to analyze and optimize energy consumption in educational settings, providing weekly reports, anomaly alerts, and personalized recommendations for savings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
